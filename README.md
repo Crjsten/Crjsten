@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou Cristen 👋
 
-<!--
-**Crjsten/Crjsten** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (2º período), migrando para a área de desenvolvimento. Foco em back-end com Java.
 
-Here are some ideas to get you started:
+## O que estou estudando
+- Java e Orientação a Objetos
+- Spring Boot e APIs REST
+- SQL e banco de dados
+- Git e testes com JUnit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- **[Retroescavabot](https://github.com/Crjsten/retroescavabot)**: timer em Java/Swing que toca áudios aleatórios com sorteio por prioridade salvo em JSON.
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/crjsten/
+- E-mail: cristendossantos@gmail.com
